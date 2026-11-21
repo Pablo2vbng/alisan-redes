@@ -1,0 +1,15 @@
+{
+ "id": "B5",
+ "fecha": "2026-11-25",
+ "hora": "19:30",
+ "tema": "Post 3 T'ajudem a demanar-lo",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/bono-comerc/post_3.jpg",
+   "caption": "No saps com demanar el bo? Ho posem fàcil 🙌\n\n1. Entra a bonocomerciodival.com\n2. Posa les teues dades i paga 50 € amb targeta\n3. Guarda el codi QR del teu bo al mòbil\n4. Ensenya'l a la caixa i paga la compra\n\nSi no te n'ixes, vine amb el mòbil a la botiga i ho fem junts.\n\n#BonoComercioDipu #ComerçLocal #ComprarAlPoble #AlisanMascotas #Benigànim #VallDAlbaida #BotigaDeMascotes"
+  }
+ }
+}

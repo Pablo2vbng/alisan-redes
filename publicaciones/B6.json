@@ -1,0 +1,15 @@
+{
+ "id": "B6",
+ "fecha": "2026-11-26",
+ "hora": "19:30",
+ "tema": "Post 4 En què el puc gastar?",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/bono-comerc/post_4.jpg",
+   "caption": "I amb el bo, què em puc emportar? Tot el que necessita el teu animal 🐶🐱\n\n✔️ Pinso i menjar humit\n✔️ Snacks i premis\n✔️ Higiene i salut\n✔️ Passeig, llits i joguets\n✔️ Acuaris i terraris\n✔️ I també coses per al jardí\n\nÉs compatible amb les nostres ofertes. I si la compra passa del saldo, pagues la diferència.\n\nVine a la botiga a gastar-lo.\n\n#BonoComercioDipu #ComerçLocal #ComprarAlPoble #AlisanMascotas #Benigànim #VallDAlbaida #BotigaDeMascotes"
+  }
+ }
+}

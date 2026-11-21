@@ -1,0 +1,17 @@
+{
+ "id": "B7",
+ "fecha": "2026-11-27",
+ "hora": "19:30",
+ "tema": "Reel 3 En què el gaste?",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_video_post",
+  "params": {
+   "video_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/bono-comerc/reel_3.mp4",
+   "caption": "Ja tens el Bono Comerç? Gasta'l a Alisan Mascotas 🐶🐱🐠\nPinso, menjar humit, snacks, higiene, passeig, llits, joguets, acuaris, terraris… i també jardí.\nA la caixa només has d'ensenyar el QR. És compatible amb les nostres ofertes i, si la compra passa del saldo, pagues la diferència.\nBons limitats, fins al 31 de gener de 2027. Vine a gastar-lo!\n📍 C/ del Sol, 10, Benigànim\n\n#BonoComercioDipu #ComerçLocal #ComprarAlPoble #AlisanMascotas #Benigànim #VallDAlbaida #BotigaDeMascotes",
+   "share_to_feed": true,
+   "thumb_offset": 2600
+  }
+ }
+}

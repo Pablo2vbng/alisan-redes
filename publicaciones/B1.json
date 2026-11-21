@@ -1,0 +1,17 @@
+{
+ "id": "B1",
+ "fecha": "2026-11-21",
+ "hora": "18:30",
+ "tema": "Reel 1 Què és el Bono Comerç?",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_video_post",
+  "params": {
+   "video_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/bono-comerc/reel_1.mp4",
+   "caption": "Pagues 50 € i compres per 100 € 🐾\nAlisan Mascotas ja és comerç adherit al Bono Comerçio Dipu de la Diputació de València.\nUn bo per DNI o NIE, per a majors de 16 anys i fins al 31 de gener de 2027 (o fins que s'esgoten).\nNo saps com demanar-lo? Vine a la botiga i t'ajudem.\n📍 C/ del Sol, 10, Benigànim\n\n#BonoComercioDipu #ComerçLocal #ComprarAlPoble #AlisanMascotas #Benigànim #VallDAlbaida #BotigaDeMascotes",
+   "share_to_feed": true,
+   "thumb_offset": 2600
+  }
+ }
+}

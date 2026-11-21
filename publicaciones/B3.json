@@ -1,0 +1,15 @@
+{
+ "id": "B3",
+ "fecha": "2026-11-23",
+ "hora": "19:30",
+ "tema": "Post 2 Així funciona",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/bono-comerc/post_2.jpg",
+   "caption": "El teu bo, en tres números 👇\n\n💚 Tu pagues: 50 €\n💚 La Diputació posa: 50 €\n💚 Per a comprar: 100 €\n\nUn bo per DNI o NIE, per a majors de 16 anys, i el pots gastar fins al 31 de gener de 2027.\n\nGuarda-ho per a quan el demanes 📌\n\n#BonoComercioDipu #ComerçLocal #ComprarAlPoble #AlisanMascotas #Benigànim #VallDAlbaida #BotigaDeMascotes"
+  }
+ }
+}

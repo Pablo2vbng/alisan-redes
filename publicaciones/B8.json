@@ -1,0 +1,15 @@
+{
+ "id": "B8",
+ "fecha": "2026-11-28",
+ "hora": "18:30",
+ "tema": "Post 5 Que no se t'escape",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/bono-comerc/post_5.jpg",
+   "caption": "Els bons són limitats ⏳\n\nEs poden comprar fins que s'esgoten o, com a molt tard, fins al 31 de gener de 2027. És el moment d'omplir el rebost del teu animal.\n\nDemana el teu bo hui a bonocomerciodival.com o vine a la botiga i t'ajudem.\n\n#BonoComercioDipu #ComerçLocal #ComprarAlPoble #AlisanMascotas #Benigànim #VallDAlbaida #BotigaDeMascotes"
+  }
+ }
+}
