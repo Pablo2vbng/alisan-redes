@@ -1,0 +1,15 @@
+{
+ "id": "N05",
+ "fecha": "2026-12-22",
+ "hora": "19:30",
+ "tema": "Navidad/Reyes 05",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/navidad-2026/navidad_05.jpg",
+   "caption": "Para el perro de tu hermana, de tu vecina o para el amigo invisible del trabajo 🎁\n\nUn cucurucho de chuches es ese detalle que siempre acierta, y queda genial con cualquier regalo.\n\n👉 Resérvalo por WhatsApp o en el 635 48 96 01 y recógelo en la tienda.\n\n📍 C/ del Sol, 10, Benigànim\n\n#AlisanMascotas #Benigànim #VallDAlbaida #NavidadPerruna #RegalosParaPerros #ChuchesParaPerros #TiendaDeMascotas"
+  }
+ }
+}

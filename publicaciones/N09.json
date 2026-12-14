@@ -1,0 +1,15 @@
+{
+ "id": "N09",
+ "fecha": "2027-01-02",
+ "hora": "18:30",
+ "tema": "Navidad/Reyes 09",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/navidad-2026/navidad_09.jpg",
+   "caption": "¿Ya tienes el Bono Comerçio Dipu? También sirve para su regalo de Reyes 👑\n\nEn Alisan somos comercio adherido: puedes usarlo en la tienda hasta el 31 de enero de 2027. Y si no sabes cómo pedirlo o canjearlo, te ayudamos.\n\n👉 Ven a la tienda con el móvil y lo hacemos juntos.\n\n📍 C/ del Sol, 10, Benigànim\n\n#AlisanMascotas #Benigànim #VallDAlbaida #ReyesMagos #BonoComercioDipu #RegalosParaPerros #TiendaDeMascotas"
+  }
+ }
+}

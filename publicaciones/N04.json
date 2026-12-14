@@ -1,0 +1,15 @@
+{
+ "id": "N04",
+ "fecha": "2026-12-21",
+ "hora": "19:30",
+ "tema": "Navidad/Reyes 04",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/navidad-2026/navidad_04.jpg",
+   "caption": "¿Tu perro es de los que no paran? Esta es su cesta 🧸\n\nChuches variadas y un peluche KONG para morder y jugar, todo envuelto y con su lazo para regalar.\n\n👉 Resérvala por WhatsApp o en el 635 48 96 01 y recógela en la tienda.\n\n📍 C/ del Sol, 10, Benigànim\n\n#AlisanMascotas #Benigànim #VallDAlbaida #NavidadPerruna #RegalosParaPerros #ChuchesParaPerros #TiendaDeMascotas"
+  }
+ }
+}

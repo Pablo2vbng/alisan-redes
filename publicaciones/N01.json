@@ -1,0 +1,15 @@
+{
+ "id": "N01",
+ "fecha": "2026-12-15",
+ "hora": "19:30",
+ "tema": "Navidad/Reyes 01",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/navidad-2026/navidad_01.jpg",
+   "caption": "Este año, que no se quede mirando cómo abrís los regalos 🎁🐶\n\nEn Alisan hemos preparado bolsitas y cestas de chuches para perretes, montadas a mano en la tienda y listas para dejar bajo el árbol.\n\n👉 Resérvala por WhatsApp o en el 635 48 96 01 y recógela en la tienda.\n\n📍 C/ del Sol, 10, Benigànim\n\n#AlisanMascotas #Benigànim #VallDAlbaida #NavidadPerruna #RegalosParaPerros #ChuchesParaPerros #TiendaDeMascotas"
+  }
+ }
+}

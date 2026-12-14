@@ -1,0 +1,15 @@
+{
+ "id": "N07",
+ "fecha": "2026-12-28",
+ "hora": "19:30",
+ "tema": "Navidad/Reyes 07",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/navidad-2026/navidad_07.jpg",
+   "caption": "Los Reyes Magos ya están de camino 👑✨\n\nY este año también pasan por Alisan: cucuruchos, bolsas y cestas de chuches para que ningún perrete se quede sin su regalo.\n\n👉 Resérvalo por WhatsApp o en el 635 48 96 01 y recógelo en la tienda.\n\n📍 C/ del Sol, 10, Benigànim\n\n#AlisanMascotas #Benigànim #VallDAlbaida #ReyesMagos #RegalosParaPerros #ChuchesParaPerros #TiendaDeMascotas"
+  }
+ }
+}

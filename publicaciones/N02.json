@@ -1,0 +1,15 @@
+{
+ "id": "N02",
+ "fecha": "2026-12-17",
+ "hora": "19:30",
+ "tema": "Navidad/Reyes 02",
+ "instagram": {
+  "connector": "instagram",
+  "account": "17841413212234201",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/Pablo2vbng/alisan-redes/main/navidad-2026/navidad_02.jpg",
+   "caption": "Recién preparados 🎄\n\nCucuruchos llenos de chuches para perro: galletas en forma de hueso, tiras, dados de carne y palitos variados. Un poco de todo para que pruebe y elija su favorito.\n\n👉 Resérvalos por WhatsApp o en el 635 48 96 01 y recógelos en la tienda.\n\n📍 C/ del Sol, 10, Benigànim\n\n#AlisanMascotas #Benigànim #VallDAlbaida #NavidadPerruna #RegalosParaPerros #ChuchesParaPerros #TiendaDeMascotas"
+  }
+ }
+}
